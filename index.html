@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse News</title>
+<meta name="description" content="A quiet, anti-filter-bubble news reader. Titles, short summaries and links only — no ads, no tracking.">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div>
+      <h1>Muse News</h1>
+      <p class="tagline">世界很大，别只看自己喜欢的那一小块。</p>
+    </div>
+    <div class="masthead-actions">
+      <span id="updated" class="updated"></span>
+      <button id="themeBtn" type="button" aria-label="切换主题">◐</button>
+    </div>
+  </div>
+  <nav id="tabs" class="tabs" aria-label="分类"></nav>
+  <div class="toolbar">
+    <div id="accessFilter" class="segmented" role="group" aria-label="阅读权限筛选">
+      <button data-access="all" class="active">全部</button>
+      <button data-access="free">Free</button>
+      <button data-access="subscribed">Subscribed</button>
+      <button data-access="paywall">Paywall</button>
+    </div>
+    <input id="search" type="search" placeholder="搜索标题 / 媒体…" aria-label="搜索">
+    <button id="bookmarkToggle" type="button">★ 收藏</button>
+  </div>
+</header>
+<main>
+  <p id="status" class="status">正在把报纸搬进来…</p>
+  <section id="feed" class="feed"></section>
+  <button id="moreBtn" type="button" class="more" hidden>再来一点</button>
+</main>
+<footer>
+  <p>只保存标题、订阅源自带的短简介与原文链接。想读全文？点开，去和作者本人见面。</p>
+  <p id="sourceHealth" class="source-health"></p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
